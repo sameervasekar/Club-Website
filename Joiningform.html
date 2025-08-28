@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Now</title>
+    <link rel="stylesheet" href="Joiningform.css">
+    
+        
+        
+</head>
+<body>
+    <div class="video-container">
+        <video autoplay muted loop id="background-video">
+            <source src="MLSC background video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div> 
+    </div>
+    <h1>Joining Procedure for the Microsoft Learners Student Club</h1>
+    <h2>The joining steps for MLSC-VIT Pune are as follows:</h2>
+    <ol>
+        <li>You will have to fill out the given form and express your interested domains you want to apply for.</li>
+        <li>Some Pre-interview tasks will be given to the applicants which they need to do before the specified last date.</li>
+        <li>Selected applicants from the Pre-Interview tasks will sit for an interview, out of which some will be shortlisted and finalized for the club.</li>
+    </ol>
+
+    <h2>Application Form for MLSC</h2>
+    <form action="submit_application.php" method="post">
+        <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+            <label for="student_id">VIT Pune Student ID:</label>
+            <input type="text" id="student_id" name="student_id" required placeholder="Enter your student ID">
+        </div>
+        
+        <div class="form-group">
+            <label for="department">Department:</label>
+            <select id="department" name="department" required>
+                <option value="CSE">Computer Science Engineering</option>
+                <option value="IT">Information Technology</option>
+                <option value="ECE">Electronics and Communication Engineering</option>
+                <option value="IC">Instrumentation and Control</option>
+                <option value="MCE">Mechanical Engineering</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="year">Year of Study:</label>
+            <select id="year" name="year" required>
+                <option value="1">First Year</option>
+                <option value="2">Second Year</option>
+                <option value="3">Third Year</option>
+                <option value="4">Fourth Year</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="domain">Preferred Domain:</label>
+            <select id="domain" name="domain" required>
+                <option value="technical">Technical Domain</option>
+                <option value="administrative">Administrative Domain</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="tech_subdomain">Select Sub-Domain (Technical):</label>
+            <select id="tech_subdomain" name="tech_subdomain">
+                <option value="ai_ml">AI/ML</option>
+                <option value="web_dev">Web Development</option>
+                <option value="app_dev">App Development</option>
+                <option value="web3">Web3</option>
+                <option value="cloud">Cloud</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="admin_subdomain">Select Sub-Domain (Administrative):</label>
+            <select id="admin_subdomain" name="admin_subdomain">
+                <option value="event_management">Event Management</option>
+                <option value="partnership">Partnership</option>
+                <option value="community">Community</option>
+                <option value="multimedia">Multimedia</option>
+                <option value="content">Content</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="skills">Skills and Interests:</label>
+            <textarea id="skills" name="skills" rows="4" required placeholder="Share your skills and interests in technology, coding, and innovation"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="motivation">Why do you want to join the Microsoft Learners Students Club?</label>
+            <textarea id="motivation" name="motivation" rows="4" required placeholder="Describe your motivation for applying"></textarea>
+        </div>
+
+        <div class="form-group">
+            <button type="submit">Submit Application</button>
+        </div>
+    </form>
+    <!-- <script src="Joiningform.js"></script> -->
+</body>
+</html>

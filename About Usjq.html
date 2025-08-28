@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="aboutus.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="video-container">
+        <video autoplay muted loop id="background-video">
+            <source src="MLSC background video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    
+    <h1 align="center">About MLSC, VIT Pune</h1>
+    <button id="toggleBtn">Hide/Show</button>
+    <button id="fadeBtn">Fade In/Fade Out</button>
+    
+    <p id="aboutText">MLSC VIT Pune is a tech community functioning under the wing of Microsoft. It's led by the on-campus Microsoft Learn Student Ambassador chosen by Microsoft. Our mission is to help, educate, and enhance tech & career skills of our fellows.
+        MLSC VIT Pune's team has a strength of 80 community members. We have developers and passionate techies from different domains like Web Development, App Development, Software Development & Coding, AI/ML, Blockchain, Cybersecurity, and Cloud Computing. We conduct workshops, host events with inspirational people in tech to help our fellows learn innovative technologies outside the curriculum, work/contribute on exciting projects, host large-scale events like MLH Hack Days, AI gaming events, participate in Microsoft events like Imagine Cup in a team, and contribute to society through our initiative MLSC #EmpowerHer. We stretch ourselves beyond our regular academics to learn, grow, and empower everyone around with the power of technology!
+    </p>
+    
+    <img width="500" src="mlsc-team-tt.jpg" alt="Team Image">
+    <img align="right" width="500" src="images.jpeg" alt="Team Image2">
+    
+    <script>
+        $(document).ready(function(){
+            $("#toggleBtn").click(function(){
+                $("#aboutText").toggle();
+            });
+
+            $("#fadeBtn").click(function(){
+                $("#aboutText").fadeToggle();
+            });
+        });
+    </script>
+</body>
+</html>

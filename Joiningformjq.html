@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Now</title>
+    <link rel="stylesheet" href="Joiningform.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#toggleForm").click(function(){
+                $("form").fadeToggle();
+            });
+            
+            $("#hideForm").click(function(){
+                $("form").hide();
+            });
+            
+            $("#showForm").click(function(){
+                $("form").show();
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="video-container">
+        <video autoplay muted loop id="background-video">
+            <source src="MLSC background video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    <h1>Joining Procedure for the Microsoft Learners Student Club</h1>
+    <h2>The joining steps for MLSC-VIT Pune are as follows:</h2>
+    <ol>
+        <li>You will have to fill out the given form and express your interested domains you want to apply for.</li>
+        <li>Some Pre-interview tasks will be given to the applicants which they need to do before the specified last date.</li>
+        <li>Selected applicants from the Pre-Interview tasks will sit for an interview, out of which some will be shortlisted and finalized for the club.</li>
+    </ol>
+    
+    <h2>Application Form for MLSC</h2>
+    <button id="toggleForm">Toggle Form</button>
+    <button id="hideForm">Hide Form</button>
+    <button id="showForm">Show Form</button>
+    
+    <form action="submit_application.php" method="post">
+        <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+            <label for="student_id">VIT Pune Student ID:</label>
+            <input type="text" id="student_id" name="student_id" required placeholder="Enter your student ID">
+        </div>
+
+        <div class="form-group">
+            <button type="submit">Submit Application</button>
+        </div>
+    </form>
+</body>
+</html>

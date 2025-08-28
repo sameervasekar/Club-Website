@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLSC VIT Pune</title>
+    <link rel="stylesheet" href="styles4.css">
+</head>
+<body>
+    <div class="video-container">
+        <video autoplay muted loop id="background-video">
+            <source src="MLSC background video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    
+    <header>
+        <h1 align="center">Microsoft Learners Student's Club of Vishwakarma Institute of Technology, Pune</h1>
+        <img width="400" align="left" src="large_Vishwakarma_Institute_of_Technology_Pune_VIT_Pune_f6f0b1aaea_19eeea4b4b.png" alt="">
+        <img align="right" src="mlscvitpune_logo.jpeg" alt="">
+        <h1>Join the community today itself and explore the joy in coding!<br>We believe in educating, empowering, and creating an impact!</h1>
+    </header>
+
+    <main>
+        <h1 align="center">MICROSOFT LEARNERS STUDENTS CLUB</h1>
+        
+        
+        <section id="committee">
+            <h2>Update Club Committee</h2>
+            <form id="committee-form">
+                <label for="club">Club:</label>
+                <select id="club">
+                    <option value="Microsoft Learners Student Club">Microsoft Learners Student Club</option>
+                    <option value="Google Developers Student Club">Google Developers Student Club</option>
+                    <option value="GedIT Club">GedIT Club</option>
+                </select>
+
+                <label for="position">Position:</label>
+                <input type="text" id="position" required>
+
+                <label for="name">Member Name:</label>
+                <input type="text" id="name" required>
+
+                <button type="submit">Update</button>
+            </form>
+            <ul id="committee-list"></ul>
+        </section>
+
+        
+        <section id="stories">
+            <h2>Success Stories</h2>
+            <form id="success-form">
+                <label for="story">Share a Success Story:</label>
+                <textarea id="story" required></textarea>
+                <button type="submit">Add Story</button>
+            </form>
+            <div id="stories-container"></div>
+        </section>
+
+        
+        <section id="email">
+            <h2>Email Success Stories</h2>
+            <button id="email-btn">Email to All VIT Students</button>
+        </section>
+    </main>
+
+    <footer>
+        <h1 align="center">Our Motto</h1>
+        <h1 align="center">"Learn, Build, Inspire"</h1>
+    </footer>
+
+    <!-- <script src="script4.js"></script> -->
+</body>
+</html>

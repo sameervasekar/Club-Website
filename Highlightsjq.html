@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highlights of MLSC-VIT,Pune</title>
+    <link rel="stylesheet" href="Highligths.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="video-container">
+        <video autoplay muted loop id="background-video">
+            <source src="MLSC background video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    <h1>Highlights of Microsoft Learner Students Club</h1>
+    <h2>Domains in the Club</h2>
+    <button id="toggle">Hide/Show Paragraphs</button>
+    <button id="fade">Fade In/Out Paragraphs</button>
+    <ol>
+        <li><h2>Technical Domains</h2>
+            <ul>
+                <li><h3>AI/ML</h3>
+                    <p class="text">-Dream of Building your own Chat-GPT or DALLE-2? Join us to dive into AI, mastering tools like TensorFlow and PyTorch while tackling real-world challenges in hackathons and research projects!</p>
+                </li>
+                <li><h3>Cloud</h3>
+                    <p class="text">-Ready to float above the competition? Join the Cloud Computing to harness the power of AWS, Azure and Google Cloud. From serverless architectures to big data crunching, we are turning vapor into value. Let us make the cloud your playground!</p>
+                </li>
+                <li><h3>Web Dev</h3>
+                    <p class="text">-Think you can outwit the web? Join Web Development to spin intricate digital webs with HTML, CSS and JavaScript. Whether you are a front-end artist or a back-end architect, we have got a place for you. Let us design the sites that make people say "Wow!"</p>
+                </li>
+                <li><h3>App Dev</h3>
+                    <p class="text">-Got an appetite for innovation? Join us and transform your ideas into sleek applications.</p>
+                </li>
+                <li><h3>Web 3</h3>
+                    <p class="text">-Curious about the crypto craze? Join Web3 to dive into blockchain tech and decentralized applications. Master Ethereum, Solidity, and smart contracts to build the future of the internet, where code is law. Be a pioneer in the digital frontier.</p>
+                </li>
+            </ul>
+        </li>
+        <li><h2>Administrative Domains</h2>
+            <ul>
+                <li><h3>Event</h3>
+                    <p class="text">-Are you a master of ceremonies? Join our Event Management team to plan, organize and execute unforgettable events. From hackathons to workshops, you will ensure everything runs smoothly and everyone has a blast. Let us create experiences that people will talk about for years!</p>
+                </li>
+                <li><h3>Partnership</h3>
+                    <p class="text">-Do you have a knack at making deals? Join the Partnership team to secure sponsorships and manage our finances. Negotiate partnerships, pitch to potential sponsors, and keep our projects funded and thriving. Be the catalyst for our success!</p>
+                </li>
+                <li><h3>Community</h3>
+                    <p class="text">-Passionate about building connections? Join the Community team to create vibrant, inclusive environments where everyone thrives. Organize events, foster friendships, and ensure every voice is heard. Let us make our community unforgettable!</p>
+                </li>
+                <li><h3>Multimedia</h3>
+                    <p class="text">-Ready to create visual masterpieces? Join the multimedia team to bring your artistic vision to life. With tools like Photoshop, Premiere Pro, and After Effects, you will produce stunning graphics and videos that leave a lasting impression. Let us turn pixels into magic!</p>
+                </li>
+                <li><h3>Content</h3>
+                    <p class="text">-Got a knack for words and storytelling? Join our content team to craft compelling narratives, engaging blog posts, and catchy social media content. Whether it is through blogs, articles, or tweets, help us share our story with the world. Your words could be the next viral sensation.</p>
+                </li>
+            </ul>
+        </li>
+    </ol>
+
+    <script>
+        $(document).ready(function() {
+            $("#toggle").click(function() {
+                $(".text").toggle();
+            });
+
+            $("#fade").click(function() {
+                $(".text").fadeToggle();
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highlights of MLSC-VIT, Pune</title>
+    <link rel="stylesheet" href="Highligths.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body class="container text-center">
+    <div class="video-container position-relative">
+        <video autoplay muted loop id="background-video" class="w-100">
+            <source src="MLSC background video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+    </div>
+    
+    <h1 class="mt-4">Highlights of Microsoft Learner Students Club</h1>
+    <h2 class="mt-3">Domains in the Club</h2>
+    <div class="my-3">
+        <button id="toggle" class="btn btn-primary">Hide/Show Paragraphs</button>
+        <button id="fade" class="btn btn-secondary">Fade In/Out Paragraphs</button>
+    </div>
+    
+    <div class="row">
+        <div class="col-md-6">
+            <h2 class="mt-4">Technical Domains</h2>
+            <ul class="list-group">
+                <li class="list-group-item">
+                    <h3>AI/ML</h3>
+                    <p class="text">Dream of building your own Chat-GPT or DALLE-2? Join us to dive into AI, mastering tools like TensorFlow and PyTorch while tackling real-world challenges in hackathons and research projects!</p>
+                </li>
+                <li class="list-group-item">
+                    <h3>Cloud</h3>
+                    <p class="text">Ready to float above the competition? Join the Cloud Computing to harness the power of AWS, Azure, and Google Cloud.</p>
+                </li>
+                <li class="list-group-item">
+                    <h3>Web Dev</h3>
+                    <p class="text">Think you can outwit the web? Join Web Development to spin intricate digital webs with HTML, CSS, and JavaScript.</p>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="col-md-6">
+            <h2 class="mt-4">Administrative Domains</h2>
+            <ul class="list-group">
+                <li class="list-group-item">
+                    <h3>Event</h3>
+                    <p class="text">Are you a master of ceremonies? Join our Event Management team to plan, organize, and execute unforgettable events.</p>
+                </li>
+                <li class="list-group-item">
+                    <h3>Partnership</h3>
+                    <p class="text">Do you have a knack for making deals? Join the Partnership team to secure sponsorships and manage our finances.</p>
+                </li>
+                <li class="list-group-item">
+                    <h3>Community</h3>
+                    <p class="text">Passionate about building connections? Join the Community team to create vibrant, inclusive environments.</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <script>
+        $(document).ready(function() {
+            $("#toggle").click(function() {
+                $(".text").toggle();
+            });
+
+            $("#fade").click(function() {
+                $(".text").fadeToggle();
+            });
+        });
+    </script>
+</body>
+</html>

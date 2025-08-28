@@ -1,0 +1,113 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+h1 {
+    color: #0078D7;
+    font-size: 2.5rem;
+    margin-top: 20px;
+}
+
+p {
+    width: 80%;
+    margin: 20px auto;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #fcf6f6;
+}
+
+
+img {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 20px 10px;
+    width: 45%;
+    max-width: 500px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+
+@media (max-width: 768px) {
+    p {
+        width: 95%;
+        font-size: 1rem;
+    }
+
+    img {
+        width: 90%;
+        display: block;
+        margin: 10px auto;
+    }
+}
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        margin: 5px 0;
+    }
+
+    table {
+        width: 100%;
+    }
+}
+
+.video-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+#background-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(8px); 
+}
+
+
+body {
+    position: relative;
+    z-index: 1;
+    color: white; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); 
+}
+
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); 
+}
+
+header, main, footer {
+    position: relative;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.5); 
+    padding: 20px;
+    border-radius: 10px;
+}
+
